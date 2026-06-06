@@ -1,0 +1,6 @@
+{
+  "name": "AI Meal Planning Assistant",
+  "description": "Smart personalized meal planning based on cooking skill, available time, diet, schedule, budget, and ingredients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
